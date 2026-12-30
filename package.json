@@ -15,7 +15,11 @@
   "type": "module",
   "main": "index.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.ts",
+    "test": "echo \"No tests\" && exit 0",
+    "gen": "npm run gen:packed && npm run gen:scripts",
+    "gen:packed": "node pack.ts",
+    "gen:scripts": "node make-scripts.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12"
