@@ -1,0 +1,23 @@
+{
+  "name": "give-up",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/JoonasOT/give-up#readme",
+  "bugs": {
+    "url": "https://github.com/JoonasOT/give-up/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoonasOT/give-up.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
