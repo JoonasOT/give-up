@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import { Readable } from "node:stream";
 import { text } from "node:stream/consumers";
 import { createBrotliDecompress } from "node:zlib";
